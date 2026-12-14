@@ -11,6 +11,10 @@ import com.component.Hosptial;
 public class HospitalService {
 	
 	public List<Hosptial> hospitalData=new ArrayList<Hosptial>();
+
+	public int addHospital(){
+		return -1;
+	}
 	
 	
 	
