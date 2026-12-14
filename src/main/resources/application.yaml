@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: SpringBootProject04-Hospital
+hospital:
+ hospitalName: Yashoda
+ listOfTreatment: 
+  - ENT
+  - Cardio
+  - Ortho
+ contactPerson: Sai
+ contactNumber: 9908657790
+ location: KPHB
